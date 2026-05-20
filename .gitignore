@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Dataset / generated files
+adt_data/
+*.vrs
+*.zip
+*.jsonl
+gaze_frames/
+output/
+short_gaze_frames/
+long_gaze_frames/
+
+# Generated outputs
+*.png
+
+# Mac / editor
+.DS_Store
+.vscode/
