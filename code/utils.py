@@ -1,8 +1,3 @@
-# Homework 5: Head Orientation and Eye Gaze with Project Aria
-# ECE 16:332:571 Virtual Reality Technology
-# Spring 2026
-# Rutgers University
-#
 # Do not modify this file
 
 import sys

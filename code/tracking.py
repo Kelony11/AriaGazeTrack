@@ -1,8 +1,3 @@
-# Homework 5: 3-DoF Orientation Tracking
-# ECE 16:332:571 Virtual Reality Technology
-# Spring 2026
-# Rutgers University
-#
 # Usage: python hw5_tracking.py <path_to_adt_sequence_folder>
 
 import sys
